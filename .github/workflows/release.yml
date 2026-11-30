@@ -42,7 +42,8 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: ["package.json", "packages/*/package.json"]
+    # .changeset/*.md: the merge of a changeset opens or updates the version pull request
+    paths: ["package.json", "packages/*/package.json", ".changeset/*.md"]
   workflow_dispatch:
 
 permissions: {}
